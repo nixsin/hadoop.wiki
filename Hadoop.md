@@ -56,3 +56,5 @@ Modify export java to `export JAVA_HOME=/usr/lib/jvm/java-8-oracle/`
 
 ## Verify Hadoop installation
 `hadoop version`
+
+https://www.drweiwang.com/install-hadoop-2-2-0-debian/
