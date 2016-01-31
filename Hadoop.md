@@ -2,4 +2,4 @@
 
 ## My debian version
 
-# cat /etc/*-release
+cat /etc/*-release
