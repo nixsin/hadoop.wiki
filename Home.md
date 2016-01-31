@@ -1,1 +1,0 @@
-# Setting up Hadoop on Debian
