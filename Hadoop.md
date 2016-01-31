@@ -33,3 +33,26 @@ BUG_REPORT_URL="http://bugs.debian.org/"
 `cd /usr/local`  
 `sudo mv hadoop-2.7.0 hadoop`  
 `sudo chown -R hadoopuser:hadoop hadoop`  
+
+## Setup Hadoop environment variables
+`cd ~`  
+`nano .bashrc`
+### Append following variables
+`export JAVA_HOME=/usr/lib/jvm/java-8-oracle/`  
+`export HADOOP_INSTALL=/usr/local/hadoop`  
+`export PATH=$PATH:$HADOOP_INSTALL/bin`  
+`export PATH=$PATH:$HADOOP_INSTALL/sbin`  
+`export HADOOP_HOME=$HADOOP_INSTALL`  
+`export HADOOP_MAPRED_HOME=$HADOOP_INSTALL`  
+`export HADOOP_COMMON_HOME=$HADOOP_INSTALL`  
+`export HADOOP_HDFS_HOME=$HADOOP_INSTALL`  
+`export HADOOP_YARN_HOME=$HADOOP_INSTALL`  
+`export HADOOP_CONF_DIR=$HADOOP_INSTALL/etc/hadoop`  
+
+### modify the $JAVA_HOME value in the hadoop-env.sh 
+`cd /usr/local/hadoop/etc/hadoop`  
+`nano hadoop-env.sh`  
+Modify export java to `export JAVA_HOME=/usr/lib/jvm/java-8-oracle/`  
+
+## Verify Hadoop installation
+`hadoop version`
